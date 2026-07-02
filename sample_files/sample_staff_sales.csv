@@ -1,0 +1,7 @@
+ employee_id , name , department , sales 
+1001, Alice , Sales , 120000
+1002,Bob,Marketing,98000
+1002,Bob,Marketing,98000
+1003, Carol , Support , 87000
+,,,
+1004,David,Sales,110000
